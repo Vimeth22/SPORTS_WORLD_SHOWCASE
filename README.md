@@ -21,7 +21,14 @@ The application emphasizes maintainability, data integrity, credential protectio
 
 ## Application Demonstration
 
-A comprehensive video demonstration showcasing the customer-facing application, administrative dashboard, and end-to-end order management workflow will be available soon.
+## Application Demonstration
+
+Explore the complete SPORTS WORLD platform through a
+video demonstration showcasing the customer-facing
+storefront, administrative dashboard, inventory management,
+checkout, and end-to-end order management workflow.
+
+[![Watch Demo](https://img.shields.io/badge/Watch-Video_Demonstration-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1-OrifeA757ERyKjbLKk8A8VJ-zxiu2VN/view?usp=sharing)
 
 ## Core Features
 
